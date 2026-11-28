@@ -1,7 +1,7 @@
 function [X, fval] = linesearchextns(problem, Nmul, fvalr, M)
 %algorithm
 % initialize parameters
-N = Nmul * problem.tspacedim;
+N = Nmul * (problem.tspacedim + 1);
 alphae = problem.alpha_epsilon_ls;
 ctest = 1;
 thetaa = 0.95;
